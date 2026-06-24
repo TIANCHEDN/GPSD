@@ -6,9 +6,9 @@ A pixel-level annotated instance segmentation dataset for grain pile perception 
 
 GPSD (Grain Pile Segmentation Dataset) contains **8,996 images** with pixel-level instance segmentation annotations, collected from real granary environments using three imaging devices:
 
-- **Handheld cameras** - close-range inspection scenarios
-- **Surveillance cameras** - fixed monitoring viewpoints  
-- **Onboard fisheye cameras** - machinery-mounted perception
+- **Handheld cameras** — close-range inspection scenarios
+- **Surveillance cameras** — fixed monitoring viewpoints
+- **Onboard fisheye cameras** — machinery-mounted perception
 
 The dataset captures grain piles under various conditions including different pile geometries, lighting conditions, background clutter, and camera viewpoints commonly encountered in practical granary operations.
 
@@ -29,12 +29,12 @@ GPSD/
 
 ## Statistics
 
-| Split | Images | Instances |
-|-------|--------|-----------|
-| Train | 7,196 | - |
-| Val | 900 | - |
-| Test | 900 | - |
-| **Total** | **8,996** | - |
+| Split | Images |
+|-------|--------|
+| Train | 7,196 |
+| Val | 900 |
+| Test | 900 |
+| **Total** | **8,996** |
 
 ## Annotation Format
 
@@ -44,8 +44,6 @@ Annotations follow the [COCO instance segmentation format](https://cocodataset.o
 - Category ID (single class: grain pile)
 
 ## Download
-
-> **Note**: Download links will be added upon publication.
 
 - **Baidu Pan**: [To be added]
 - **Google Drive**: [To be added]
@@ -61,7 +59,7 @@ If you use GPSD in your research, please cite:
 ```bibtex
 @article{gpseg_yolo_2026,
   title     = {GPSeg-YOLO: Onboard-Capable Grain Pile Instance Segmentation for Intelligent Granary Machinery Perception},
-  author    = {[Author names to be added]},
+  author    = {[Author names to be added upon publication]},
   journal   = {Applied Engineering in Agriculture},
   year      = {2026},
   note      = {Under review}
