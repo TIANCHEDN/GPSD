@@ -45,7 +45,7 @@ Annotations follow the [COCO instance segmentation format](https://cocodataset.o
 
 ## Download
 
-- **Baidu Pan**: [To be added]
+- **Baidu Pan**: [GPSD.zip](https://pan.baidu.com/s/1BzC3E_-82ERs0ANbH0weJg?pwd=veqi) (extraction code: veqi)
 - **Google Drive**: [To be added]
 
 ## License
